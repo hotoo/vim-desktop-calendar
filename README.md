@@ -14,6 +14,7 @@ and Vim. All files are PDF format, about 310 Kbyte.
 [English - Letter](https://raw.githubusercontent.com/hotoo/vim-desktop-calendar/main/files/2027_en_le.pdf)<br/>
 [Dutch - A4](https://raw.githubusercontent.com/hotoo/vim-desktop-calendar/main/files/2027_nl_a4.pdf)<br/>
 [German - A4](https://raw.githubusercontent.com/hotoo/vim-desktop-calendar/main/files/2027_de_a4.pdf)<br/>
+[中文 - A4](https://raw.githubusercontent.com/hotoo/vim-desktop-calendar/main/files/2027_zh_a4.pdf)<br/>
 
 <br/>
 
